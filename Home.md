@@ -6,7 +6,7 @@ The restoration of my MPC1000 includes the following:
 
 **SWITCHES:** 29 small switches + 6 larger switches (ref: OMRON B3F-1020 x 29, OMRON B3W-4000 (S) x 6). A long desoldering job* ahead but fixing non-responsive buttons is my #1 priority with this machine. Btw, I chose OMRON instead of ALPS SKHHAKA010. Imo, although they have the same actuation force of 100g the OMRON are softer and quieter.
 
-**LEDS:** ? Not sure yet if I replace the green LED with some white ones…
+**LEDS:** ? Not sure yet
 
 **PADS:** Thick black pads from MPCstuff I guess, unless I come up with an alternative solution (3d printed thing underneath?) to improve the sensitivity of the original grey pads. My MPC already has the “upgraded / one block” pads and sensor). I hope I don’t need to replace the sensor sheet, it seems to be in good condition.
 
@@ -16,6 +16,6 @@ The restoration of my MPC1000 includes the following:
 
 **HARD DRIVE:** Not sure I need that but I already tried a “wild” hack of the HD connector the other day. I desoldered the large SUB-D connector and tried to connect a 44pins IDE connector instead. There’s some pinout mod to be done but someone has kindly put the schematic online. I printed a small case to put an SD to IDE adaptor in there but the result after soldering 40+ wires like that was too messy and brittle. I removed everything and decided to create a simple FFC to IDE adapter someday and to add that to my next order at JLCPCB.
 
-**CF/SD CARD:** I ordered a few SD card and micro SD cards (various brands listed here and various capacities) and a different SD to CF adapter and will test all of them. Hopefully I will find one with no faulty sectors, correct load time, no freeze. When everything’s done, I’ll get a JJOS2XL password.
+**CF/SD CARD:** I ordered a few SD card and micro SD cards (various brands listed here and various capacities) and a different SD to CF adapter and will test all of them. Hopefully I will find one with no faulty sectors, correct load time, no freeze. 
 
 **POWER SUPPLY:** I'll install one of these new USB-C/powerbank/ internal battery pack solution made by ModularSound to make the MPC completely portable.
