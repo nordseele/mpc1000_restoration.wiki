@@ -1,5 +1,3 @@
-Welcome to the mpc1000_restoration wiki!
-
 The restoration of my MPC1000 includes the following:
 
 **DISPLAY:** Black background, white LED display sourced from China via Ebay. (240x64 T6963). This seems to involve two steps: bridging one pin and also desoldering the actual ribbon connector. That was not planned at first but I found a very cheap source, so why not ? I don’t know if someone has tried these already but this is what I got 1. No guarantee yet, I hope it works.
